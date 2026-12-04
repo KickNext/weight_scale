@@ -1,7 +1,7 @@
 group = "com.kicknext.weight_scale"
 version = "1.0-SNAPSHOT"
 
-val kotlinVersion = "1.9.24"
+val kotlinVersion = "2.4.20"
 
 buildscript {
     repositories {
@@ -11,8 +11,8 @@ buildscript {
     }
 
     dependencies {
-        classpath("com.android.tools.build:gradle:8.3.2")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
+        classpath("com.android.tools.build:gradle:9.3.1")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.20")
     }
 }
 
@@ -26,21 +26,15 @@ allprojects {
 
 plugins {
     id("com.android.library")
-    id("kotlin-android")
 }
 
 android {
     namespace = "com.kicknext.weight_scale"
     compileSdk = 36
-    buildToolsVersion = "35.0.0"
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
-    }
-
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_11.toString()
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     sourceSets {
@@ -49,7 +43,7 @@ android {
     }
 
     defaultConfig {
-        minSdk = 19
+        minSdk = 24
     }
 
     testOptions {
@@ -63,6 +57,12 @@ android {
                 }
             }
         }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
 
