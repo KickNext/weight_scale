@@ -1,0 +1,3 @@
+# Weight Scale
+
+@AGENTS.md
