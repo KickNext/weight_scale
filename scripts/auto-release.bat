@@ -144,8 +144,8 @@ echo [*] Tag v!NEW_VERSION! created and pushed
 echo [*] GitHub Actions will now create the release and publish to pub.dev
 echo.
 echo Next steps:
-echo    - Monitor GitHub Actions: https://github.com/nikitiser/weight_scale/actions
-echo    - Check release: https://github.com/nikitiser/weight_scale/releases
+echo    - Monitor GitHub Actions: https://github.com/KickNext/weight_scale/actions
+echo    - Check release: https://github.com/KickNext/weight_scale/releases
 echo    - Verify pub.dev: https://pub.dev/packages/weight_scale
 
 pause

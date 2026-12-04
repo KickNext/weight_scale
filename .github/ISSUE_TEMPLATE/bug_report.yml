@@ -3,7 +3,7 @@ description: Create a report to help us improve the weight scale plugin
 title: "[BUG] "
 labels: ["bug", "needs-triage"]
 assignees:
-  - nikitiser
+  - KickNext
 
 body:
   - type: markdown

@@ -3,7 +3,7 @@ description: Suggest an idea for the weight scale plugin
 title: "[FEATURE] "
 labels: ["enhancement", "needs-triage"]
 assignees:
-  - nikitiser
+  - KickNext
 
 body:
   - type: markdown

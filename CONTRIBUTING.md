@@ -68,9 +68,9 @@ We use GitHub to host code, track issues and feature requests, as well as accept
 
 When you submit code changes, your submissions are understood to be under the same [MIT License](LICENSE) that covers the project.
 
-## Report bugs using GitHub's [issue tracker](https://github.com/nikitiser/weight_scale/issues)
+## Report bugs using GitHub's [issue tracker](https://github.com/KickNext/weight_scale/issues)
 
-We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/nikitiser/weight_scale/issues/new).
+We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/KickNext/weight_scale/issues/new).
 
 **Great Bug Reports** tend to have:
 

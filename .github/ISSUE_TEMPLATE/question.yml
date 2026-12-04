@@ -3,7 +3,7 @@ description: Ask a question about using the weight scale plugin
 title: "[QUESTION] "
 labels: ["question", "needs-answer"]
 assignees:
-  - nikitiser
+  - KickNext
 
 body:
   - type: markdown

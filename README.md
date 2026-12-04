@@ -4,8 +4,8 @@ A Flutter plugin for interfacing with commercial weight scales via RS232 using t
 
 [![pub package](https://img.shields.io/pub/v/weight_scale.svg)](https://pub.dev/packages/weight_scale)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/nikitiser/weight_scale/actions/workflows/ci.yml/badge.svg)](https://github.com/nikitiser/weight_scale/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/nikitiser/weight_scale/branch/main/graph/badge.svg)](https://codecov.io/gh/nikitiser/weight_scale)
+[![CI](https://github.com/KickNext/weight_scale/actions/workflows/ci.yml/badge.svg)](https://github.com/KickNext/weight_scale/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/KickNext/weight_scale/branch/main/graph/badge.svg)](https://codecov.io/gh/KickNext/weight_scale)
 
 ## Features
 
@@ -306,7 +306,7 @@ See [CHANGELOG.md](CHANGELOG.md) for a detailed list of changes.
 
 ## Support
 
-- 📖 [Documentation](https://github.com/nikitiser/weight_scale#readme)
-- 🐛 [Bug Reports](https://github.com/nikitiser/weight_scale/issues)
-- 💬 [Discussions](https://github.com/nikitiser/weight_scale/discussions)
-- 📧 [Contact](mailto:nikitiser@gmail.com)
+- 📖 [Documentation](https://github.com/KickNext/weight_scale#readme)
+- 🐛 [Bug Reports](https://github.com/KickNext/weight_scale/issues)
+- 💬 [Discussions](https://github.com/KickNext/weight_scale/discussions)
+- 📧 [Contact](mailto:hello@kicknext.dev)
